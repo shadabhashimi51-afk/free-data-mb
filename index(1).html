@@ -1,94 +1,139 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10243a">
-  <title>راهنمای بسته‌های اینترنت</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071629">
+  <meta name="description" content="معلومات و راهنمای بسته‌های اینترنت و خدمات اپراتورهای مخابراتی افغانستان">
+  <title>Free Data MB Internet | خدمات اینترنت افغانستان</title>
   <style>
-    :root{--navy:#10243a;--blue:#1769aa;--cyan:#dff4ff;--ink:#172536;--muted:#627286;--bg:#f4f7fb;--white:#fff;--line:#e4eaf1}
+    :root{--bg:#071629;--panel:#102d4d;--panel2:#12395d;--text:#f4f8ff;--muted:#b8c9dc;--accent:#35c6a3;--line:#294866}
     *{box-sizing:border-box}
-    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
-    header{background:linear-gradient(135deg,#10243a,#1769aa);color:#fff;padding:28px 18px 54px}
-    .wrap{max-width:900px;margin:auto}
-    .brand{font-size:14px;opacity:.85}
-    h1{font-size:clamp(27px,6vw,42px);line-height:1.4;margin:18px 0 8px}
-    header p{margin:0;color:#e4f3ff;max-width:650px}
-    main{max-width:900px;margin:-28px auto 40px;padding:0 14px}
-    .panel{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px;box-shadow:0 8px 26px rgba(16,36,58,.06)}
-    h2{font-size:21px;margin:0 0 12px}
-    .notice{background:#fff8e8;border:1px solid #f3dfad;border-radius:12px;padding:13px 15px;color:#654b12}
-    label{display:block;font-weight:bold;margin:14px 0 6px}
-    select{width:100%;padding:13px;border:1px solid #cbd6e2;border-radius:10px;background:#fff;font:inherit;color:var(--ink)}
-    button,.linkbtn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;background:var(--blue);color:#fff;font:inherit;font-weight:bold;text-decoration:none;cursor:pointer;margin-top:14px}
-    button:focus,select:focus{outline:3px solid #9bd7ff;outline-offset:2px}
-    .result{display:none;margin-top:14px;background:var(--cyan);border-radius:12px;padding:14px}
-    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
-    .card{border:1px solid var(--line);border-radius:13px;padding:16px;background:#fff}
-    .card strong{display:block;margin-bottom:5px}
-    .muted{color:var(--muted);font-size:14px}
-    footer{text-align:center;color:var(--muted);font-size:13px;padding:12px 20px 30px}
-    a{color:#125d9b}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#071629,#0b2340 55%,#071629);color:var(--text);line-height:1.8}
+    a{color:inherit}
+    .wrap{width:min(1080px,92%);margin:auto}
+    header{padding:26px 0 18px;background:rgba(16,45,77,.88);border-bottom:1px solid var(--line)}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .brand{font-size:clamp(22px,4vw,32px);font-weight:800;margin:0}
+    .tag{color:var(--muted);margin:4px 0 0}
+    button,.btn{border:0;border-radius:12px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+    .lang{background:#e9f4ff;color:#102d4d}
+    .hero{padding:48px 0 34px;text-align:center}
+    .hero h1{font-size:clamp(26px,5vw,42px);line-height:1.4;margin:0 0 12px}
+    .hero p{color:var(--muted);max-width:720px;margin:0 auto 22px}
+    .pill{display:inline-block;background:rgba(53,198,163,.14);color:#7ce8cb;border:1px solid rgba(53,198,163,.35);padding:5px 12px;border-radius:999px;font-size:13px}
+    section{padding:24px 0}
+    .section-title{font-size:24px;margin:0 0 8px}
+    .sub{color:var(--muted);margin:0 0 20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .card{background:linear-gradient(145deg,var(--panel),#0c2540);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 28px #0002}
+    .card h3{margin:0 0 8px;font-size:20px}
+    .card p{color:var(--muted);margin:0 0 14px;font-size:14px}
+    .btn{background:var(--accent);color:#05251f}
+    .btn.secondary{background:#e9f4ff;color:#102d4d}
+    .notice{border-right:4px solid var(--accent);background:rgba(18,57,93,.72);padding:16px 18px;border-radius:12px;color:#dceaff}
+    .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+    .step{background:#0d2743;border:1px solid var(--line);border-radius:14px;padding:16px}
+    .step b{color:#7ce8cb}
+    footer{margin-top:34px;padding:24px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:13px}
+    .small{font-size:12px;color:var(--muted)}
+    [dir="ltr"] .notice{border-right:0;border-left:4px solid var(--accent)}
+    [dir="ltr"] body{text-align:left}
+    @media(max-width:520px){.hero{padding:34px 0 22px}.top{align-items:flex-start}.lang{padding:8px 12px}}
   </style>
 </head>
 <body>
 <header>
-  <div class="wrap">
-    <div class="brand">راهنمای ساده و رایگان</div>
-    <h1>بسته‌های اینترنت را هوشمندانه پیدا کن</h1>
-    <p>روش‌های امن برای بررسی بسته‌ها، تخفیف‌ها و پیشنهادهای رسمی اپراتور سیم‌کارتت.</p>
+  <div class="wrap top">
+    <div>
+      <p class="brand">Free Data MB Internet</p>
+      <p class="tag" data-fa="دنیای اینترنت و خدمات آنلاین" data-en="Your guide to internet and online services">دنیای اینترنت و خدمات آنلاین</p>
+    </div>
+    <button class="lang" id="langBtn" type="button" aria-label="Change language">English</button>
   </div>
 </header>
-<main>
-  <section class="panel">
-    <div class="notice"><strong>توجه:</strong> این وب‌سایت خودش اینترنت رایگان یا MB به سیم‌کارت اضافه نمی‌کند. بسته‌ها و تخفیف‌ها را فقط اپراتور مخابراتی فعال می‌کند. برای جلوگیری از کلاه‌برداری، رمز، کد پیامکی یا اطلاعات پرداختت را در سایت‌های ناشناس وارد نکن.</div>
-  </section>
-  <section class="panel">
-    <h2>از کجا پیشنهادهای رسمی را بررسی کنم؟</h2>
-    <p>اپراتور سیم‌کارتت را انتخاب کن تا راهنمای مناسب نمایش داده شود.</p>
-    <label for="operator">اپراتور سیم‌کارت</label>
-    <select id="operator">
-      <option value="">انتخاب کن</option>
-      <option value="awcc">افغان بی‌سیم (AWCC)</option>
-      <option value="roshan">روشن</option>
-      <option value="etisalat">اتصالات</option>
-      <option value="salaam">سلام</option>
-      <option value="other">اپراتور دیگر / مطمئن نیستم</option>
-    </select>
-    <button id="show">نمایش راهنما</button>
-    <div class="result" id="result" aria-live="polite"></div>
-  </section>
-  <section class="panel">
-    <h2>سه راه امن برای پیدا کردن بسته ارزان</h2>
-    <div class="cards">
-      <div class="card"><strong>۱. اپلیکیشن رسمی</strong><span class="muted">اپ رسمی اپراتورت را از فروشگاه معتبر نصب کن و بخش بسته‌ها یا پیشنهادها را ببین.</span></div>
-      <div class="card"><strong>۲. خدمات مشتریان</strong><span class="muted">از شماره خدمات مشتریان درج‌شده روی سیم‌کارت یا وب‌سایت رسمی اپراتور درباره پیشنهادهای فعال بپرس.</span></div>
-      <div class="card"><strong>۳. پیامک‌های رسمی</strong><span class="muted">فقط پیامک‌هایی را معتبر بدان که فرستنده و شرایطشان از راه رسمی اپراتور تأیید شده باشد.</span></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="pill" data-fa="راهنمای اپراتورهای افغانستان" data-en="Afghanistan mobile network guide">راهنمای اپراتورهای افغانستان</span>
+    <h1 data-fa="به سایت ما خوش آمدید!" data-en="Welcome to our website!">به سایت ما خوش آمدید!</h1>
+    <p data-fa="در اینجا می‌توانید راهنمای بسته‌های اینترنت، خدمات آنلاین و راه‌های بررسی پیشنهادهای رسمی اپراتورهای مخابراتی افغانستان را پیدا کنید."
+       data-en="Find guidance about internet packages, online services, and how to check official offers from Afghanistan's mobile operators.">
+      در اینجا می‌توانید راهنمای بسته‌های اینترنت، خدمات آنلاین و راه‌های بررسی پیشنهادهای رسمی اپراتورهای مخابراتی افغانستان را پیدا کنید.
+    </p>
+  </div>
+
+  <section>
+    <h2 class="section-title" data-fa="اپراتورهای مخابراتی" data-en="Mobile operators">اپراتورهای مخابراتی</h2>
+    <p class="sub" data-fa="برای دیدن بسته‌ها و پیشنهادهای تازه، به وب‌سایت رسمی اپراتور مراجعه کنید." data-en="Visit the operator's official website to check current packages and offers.">برای دیدن بسته‌ها و پیشنهادهای تازه، به وب‌سایت رسمی اپراتور مراجعه کنید.</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Roshan | روشن</h3>
+        <p data-fa="معلومات بسته‌ها، خدمات و پیشنهادهای رسمی روشن را بررسی کنید." data-en="Check Roshan's official packages, services, and offers.">معلومات بسته‌ها، خدمات و پیشنهادهای رسمی روشن را بررسی کنید.</p>
+        <a class="btn" href="https://www.roshan.af/" target="_blank" rel="noopener noreferrer" data-fa="وب‌سایت رسمی" data-en="Official website">وب‌سایت رسمی</a>
+      </article>
+      <article class="card">
+        <h3>AWCC | افغان بیسیم</h3>
+        <p data-fa="برای معلومات تازه درباره بسته‌ها و خدمات افغان بیسیم مراجعه کنید." data-en="Visit AWCC for current package and service information.">برای معلومات تازه درباره بسته‌ها و خدمات افغان بیسیم مراجعه کنید.</p>
+        <a class="btn" href="https://www.afghan-wireless.com/" target="_blank" rel="noopener noreferrer" data-fa="وب‌سایت رسمی" data-en="Official website">وب‌سایت رسمی</a>
+      </article>
+      <article class="card">
+        <h3>Etisalat | اتصالات</h3>
+        <p data-fa="پیشنهادها و خدمات رسمی اتصالات افغانستان را بررسی کنید." data-en="Check official Etisalat Afghanistan services and offers.">پیشنهادها و خدمات رسمی اتصالات افغانستان را بررسی کنید.</p>
+        <a class="btn" href="https://www.etisalat.af/" target="_blank" rel="noopener noreferrer" data-fa="وب‌سایت رسمی" data-en="Official website">وب‌سایت رسمی</a>
+      </article>
+      <article class="card">
+        <h3>ATOMA</h3>
+        <p data-fa="معلومات خدمات و بسته‌های اپراتور ATOMA را از منبع رسمی دنبال کنید." data-en="Follow ATOMA's official source for service and package information.">معلومات خدمات و بسته‌های اپراتور ATOMA را از منبع رسمی دنبال کنید.</p>
+        <a class="btn" href="https://atoma.com.af/" target="_blank" rel="noopener noreferrer" data-fa="وب‌سایت رسمی" data-en="Official website">وب‌سایت رسمی</a>
+      </article>
+      <article class="card">
+        <h3>Salaam | سلام</h3>
+        <p data-fa="بسته‌ها و خدمات شبکه سلام را در وب‌سایت رسمی مشاهده کنید." data-en="View Salaam network packages and services on its official website.">بسته‌ها و خدمات شبکه سلام را در وب‌سایت رسمی مشاهده کنید.</p>
+        <a class="btn" href="https://www.salaam.af/" target="_blank" rel="noopener noreferrer" data-fa="وب‌سایت رسمی" data-en="Official website">وب‌سایت رسمی</a>
+      </article>
     </div>
   </section>
-  <section class="panel">
-    <h2>یادآوری امنیتی</h2>
-    <ul>
-      <li>برای دریافت MB رایگان، رمز حساب یا کد ورودت را به کسی نده.</li>
-      <li>روی لینک‌های ناشناس وعده‌دهنده «اینترنت نامحدود رایگان» کلیک نکن.</li>
-      <li>قبل از فعال‌سازی هر بسته، قیمت، حجم و مدت اعتبار را بررسی کن.</li>
-    </ul>
+
+  <section>
+    <h2 class="section-title" data-fa="اینترنت رایگان و پیشنهادها" data-en="Free internet and promotions">اینترنت رایگان و پیشنهادها</h2>
+    <div class="notice" data-fa="این سایت انترنت رایگان یا کریدت رایگان ایجاد نمی‌کند. اگر اپراتوری کمپاین رایگان، بونس یا پیشنهاد ویژه داشته باشد، شرایط آن را فقط از صفحه‌ها و شماره‌های رسمی همان اپراتور بررسی کنید. هیچ رمز، کود تأیید یا معلومات شخصی خود را در سایت‌های ناشناس وارد نکنید."
+         data-en="This website cannot generate free data or free credit. If an operator offers a free campaign, bonus, or special promotion, verify its terms only through that operator's official channels. Never enter passwords, verification codes, or personal information on unknown websites.">
+      این سایت انترنت رایگان یا کریدت رایگان ایجاد نمی‌کند. اگر اپراتوری کمپاین رایگان، بونس یا پیشنهاد ویژه داشته باشد، شرایط آن را فقط از صفحه‌ها و شماره‌های رسمی همان اپراتور بررسی کنید. هیچ رمز، کود تأیید یا معلومات شخصی خود را در سایت‌های ناشناس وارد نکنید.
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" data-fa="چگونه بسته مناسب را پیدا کنیم؟" data-en="How to find the right package">چگونه بسته مناسب را پیدا کنیم؟</h2>
+    <div class="steps">
+      <div class="step"><b>01</b><p data-fa="اپراتور سیم‌کارت خود را انتخاب کنید." data-en="Choose your SIM card operator.">اپراتور سیم‌کارت خود را انتخاب کنید.</p></div>
+      <div class="step"><b>02</b><p data-fa="به وب‌سایت رسمی اپراتور بروید." data-en="Open the operator's official website.">به وب‌سایت رسمی اپراتور بروید.</p></div>
+      <div class="step"><b>03</b><p data-fa="قیمت، حجم، مدت اعتبار و شرایط فعال‌سازی را بررسی کنید." data-en="Check price, data allowance, validity, and activation terms.">قیمت، حجم، مدت اعتبار و شرایط فعال‌سازی را بررسی کنید.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" data-fa="تماس با ما" data-en="Contact us">تماس با ما</h2>
+    <p class="sub" data-fa="برای پیشنهاد یا گزارش مشکل، می‌توانید از راه ارتباطی که مدیر سایت در نسخه نهایی اضافه می‌کند استفاده کنید." data-en="For suggestions or to report an issue, use the contact method the site owner adds to the published version.">برای پیشنهاد یا گزارش مشکل، می‌توانید از راه ارتباطی که مدیر سایت در نسخه نهایی اضافه می‌کند استفاده کنید.</p>
+    <p class="small" data-fa="این وب‌سایت یک راهنمای مستقل است و نماینده رسمی هیچ‌یک از اپراتورها نیست." data-en="This is an independent guide and is not an official representative of any mobile operator.">این وب‌سایت یک راهنمای مستقل است و نماینده رسمی هیچ‌یک از اپراتورها نیست.</p>
   </section>
 </main>
-<footer>این صفحه یک راهنمای مستقل است و وابستگی رسمی به اپراتورهای مخابراتی ندارد.</footer>
+
+<footer>
+  <div class="wrap">© 2026 Free Data MB Internet — <span data-fa="تمام حقوق محفوظ است." data-en="All rights reserved.">تمام حقوق محفوظ است.</span></div>
+</footer>
+
 <script>
-  const guides = {
-    awcc: "برای افغان بی‌سیم، اپلیکیشن یا وب‌سایت رسمی AWCC و خدمات مشتریان را بررسی کن. قیمت و کد فعال‌سازی را فقط از منبع رسمی تأیید کن.",
-    roshan: "برای روشن، اپلیکیشن یا وب‌سایت رسمی Roshan و خدمات مشتریان را بررسی کن. پیش از فعال‌سازی، حجم، قیمت و مدت اعتبار را تأیید کن.",
-    etisalat: "برای اتصالات، اپلیکیشن یا وب‌سایت رسمی Etisalat Afghanistan و خدمات مشتریان را بررسی کن. از کدهای منتشرشده در صفحات ناشناس استفاده نکن.",
-    salaam: "برای سلام، وب‌سایت رسمی یا خدمات مشتریان شبکه سلام را بررسی کن و شرایط بسته را پیش از فعال‌سازی تأیید کن.",
-    other: "نام اپراتورت را از روی سیم‌کارت یا تنظیمات تلفن پیدا کن و فقط از اپلیکیشن، وب‌سایت یا خدمات مشتریان رسمی آن اطلاعات بگیر."
-  };
-  document.getElementById("show").addEventListener("click", () => {
-    const key = document.getElementById("operator").value;
-    const box = document.getElementById("result");
-    box.textContent = key ? guides[key] : "لطفاً اول اپراتور سیم‌کارتت را انتخاب کن.";
-    box.style.display = "block";
+  const langBtn = document.getElementById('langBtn');
+  let currentLang = 'fa';
+  langBtn.addEventListener('click', () => {
+    currentLang = currentLang === 'fa' ? 'en' : 'fa';
+    document.documentElement.lang = currentLang;
+    document.documentElement.dir = currentLang === 'fa' ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-fa][data-en]').forEach(el => {
+      el.textContent = el.dataset[currentLang];
+    });
+    langBtn.textContent = currentLang === 'fa' ? 'English' : 'دری';
   });
 </script>
 </body>
