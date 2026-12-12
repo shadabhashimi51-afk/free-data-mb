@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <title>راهنمای بسته‌های اینترنت</title>
+  <style>
+    :root{--navy:#10243a;--blue:#1769aa;--cyan:#dff4ff;--ink:#172536;--muted:#627286;--bg:#f4f7fb;--white:#fff;--line:#e4eaf1}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+    header{background:linear-gradient(135deg,#10243a,#1769aa);color:#fff;padding:28px 18px 54px}
+    .wrap{max-width:900px;margin:auto}
+    .brand{font-size:14px;opacity:.85}
+    h1{font-size:clamp(27px,6vw,42px);line-height:1.4;margin:18px 0 8px}
+    header p{margin:0;color:#e4f3ff;max-width:650px}
+    main{max-width:900px;margin:-28px auto 40px;padding:0 14px}
+    .panel{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px;box-shadow:0 8px 26px rgba(16,36,58,.06)}
+    h2{font-size:21px;margin:0 0 12px}
+    .notice{background:#fff8e8;border:1px solid #f3dfad;border-radius:12px;padding:13px 15px;color:#654b12}
+    label{display:block;font-weight:bold;margin:14px 0 6px}
+    select{width:100%;padding:13px;border:1px solid #cbd6e2;border-radius:10px;background:#fff;font:inherit;color:var(--ink)}
+    button,.linkbtn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;background:var(--blue);color:#fff;font:inherit;font-weight:bold;text-decoration:none;cursor:pointer;margin-top:14px}
+    button:focus,select:focus{outline:3px solid #9bd7ff;outline-offset:2px}
+    .result{display:none;margin-top:14px;background:var(--cyan);border-radius:12px;padding:14px}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+    .card{border:1px solid var(--line);border-radius:13px;padding:16px;background:#fff}
+    .card strong{display:block;margin-bottom:5px}
+    .muted{color:var(--muted);font-size:14px}
+    footer{text-align:center;color:var(--muted);font-size:13px;padding:12px 20px 30px}
+    a{color:#125d9b}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">راهنمای ساده و رایگان</div>
+    <h1>بسته‌های اینترنت را هوشمندانه پیدا کن</h1>
+    <p>روش‌های امن برای بررسی بسته‌ها، تخفیف‌ها و پیشنهادهای رسمی اپراتور سیم‌کارتت.</p>
+  </div>
+</header>
+<main>
+  <section class="panel">
+    <div class="notice"><strong>توجه:</strong> این وب‌سایت خودش اینترنت رایگان یا MB به سیم‌کارت اضافه نمی‌کند. بسته‌ها و تخفیف‌ها را فقط اپراتور مخابراتی فعال می‌کند. برای جلوگیری از کلاه‌برداری، رمز، کد پیامکی یا اطلاعات پرداختت را در سایت‌های ناشناس وارد نکن.</div>
+  </section>
+  <section class="panel">
+    <h2>از کجا پیشنهادهای رسمی را بررسی کنم؟</h2>
+    <p>اپراتور سیم‌کارتت را انتخاب کن تا راهنمای مناسب نمایش داده شود.</p>
+    <label for="operator">اپراتور سیم‌کارت</label>
+    <select id="operator">
+      <option value="">انتخاب کن</option>
+      <option value="awcc">افغان بی‌سیم (AWCC)</option>
+      <option value="roshan">روشن</option>
+      <option value="etisalat">اتصالات</option>
+      <option value="salaam">سلام</option>
+      <option value="other">اپراتور دیگر / مطمئن نیستم</option>
+    </select>
+    <button id="show">نمایش راهنما</button>
+    <div class="result" id="result" aria-live="polite"></div>
+  </section>
+  <section class="panel">
+    <h2>سه راه امن برای پیدا کردن بسته ارزان</h2>
+    <div class="cards">
+      <div class="card"><strong>۱. اپلیکیشن رسمی</strong><span class="muted">اپ رسمی اپراتورت را از فروشگاه معتبر نصب کن و بخش بسته‌ها یا پیشنهادها را ببین.</span></div>
+      <div class="card"><strong>۲. خدمات مشتریان</strong><span class="muted">از شماره خدمات مشتریان درج‌شده روی سیم‌کارت یا وب‌سایت رسمی اپراتور درباره پیشنهادهای فعال بپرس.</span></div>
+      <div class="card"><strong>۳. پیامک‌های رسمی</strong><span class="muted">فقط پیامک‌هایی را معتبر بدان که فرستنده و شرایطشان از راه رسمی اپراتور تأیید شده باشد.</span></div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>یادآوری امنیتی</h2>
+    <ul>
+      <li>برای دریافت MB رایگان، رمز حساب یا کد ورودت را به کسی نده.</li>
+      <li>روی لینک‌های ناشناس وعده‌دهنده «اینترنت نامحدود رایگان» کلیک نکن.</li>
+      <li>قبل از فعال‌سازی هر بسته، قیمت، حجم و مدت اعتبار را بررسی کن.</li>
+    </ul>
+  </section>
+</main>
+<footer>این صفحه یک راهنمای مستقل است و وابستگی رسمی به اپراتورهای مخابراتی ندارد.</footer>
+<script>
+  const guides = {
+    awcc: "برای افغان بی‌سیم، اپلیکیشن یا وب‌سایت رسمی AWCC و خدمات مشتریان را بررسی کن. قیمت و کد فعال‌سازی را فقط از منبع رسمی تأیید کن.",
+    roshan: "برای روشن، اپلیکیشن یا وب‌سایت رسمی Roshan و خدمات مشتریان را بررسی کن. پیش از فعال‌سازی، حجم، قیمت و مدت اعتبار را تأیید کن.",
+    etisalat: "برای اتصالات، اپلیکیشن یا وب‌سایت رسمی Etisalat Afghanistan و خدمات مشتریان را بررسی کن. از کدهای منتشرشده در صفحات ناشناس استفاده نکن.",
+    salaam: "برای سلام، وب‌سایت رسمی یا خدمات مشتریان شبکه سلام را بررسی کن و شرایط بسته را پیش از فعال‌سازی تأیید کن.",
+    other: "نام اپراتورت را از روی سیم‌کارت یا تنظیمات تلفن پیدا کن و فقط از اپلیکیشن، وب‌سایت یا خدمات مشتریان رسمی آن اطلاعات بگیر."
+  };
+  document.getElementById("show").addEventListener("click", () => {
+    const key = document.getElementById("operator").value;
+    const box = document.getElementById("result");
+    box.textContent = key ? guides[key] : "لطفاً اول اپراتور سیم‌کارتت را انتخاب کن.";
+    box.style.display = "block";
+  });
+</script>
+</body>
+</html>
